@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.dashboard_state.json
+.score_history.json
+.streamlit/secrets.toml
